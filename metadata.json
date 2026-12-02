@@ -1,0 +1,6 @@
+{
+  "name": "PrepOS",
+  "description": "Your AI placement companion — a CareerOS for B.Tech students aiming for product-based companies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
